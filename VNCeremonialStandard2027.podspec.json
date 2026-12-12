@@ -1,0 +1,28 @@
+{
+  "name": "VNCeremonialStandard2027",
+  "version": "1.0.0",
+  "summary": "Vietnamese Traditional Ceremonial Offerings 21-Category Standard & 4-Tier VAT Calculator (2027).",
+  "description": "Open-source Swift dataset and calculator for 21 traditional Vietnamese ceremonial offering categories in 2027, including 5% pre-tax multi-tray discount and 4-tier VAT (0%/5%/8%/10%) invoicing compliance by CONG TY TNHH DO CUNG THIEN PHUC (MST 0317454404).",
+  "homepage": "https://docungthienphuc.com/",
+  "documentation_url": "https://docungthienphuc.com/mam-cung/mam-cung-khai-truong-dau-nam",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "CONG TY TNHH DO CUNG THIEN PHUC": "cocoapods@docungthienphuc.com"
+  },
+  "platforms": {
+    "ios": "13.0",
+    "osx": "11.0"
+  },
+  "source": {
+    "git": "https://github.com/docungthienphuc-hub/VNCeremonialStandard2027.git",
+    "tag": "1.0.0"
+  },
+  "source_files": "Sources/VNCeremonialStandard2027/**/*.swift",
+  "swift_versions": [
+    "5.0",
+    "5.9"
+  ]
+}
